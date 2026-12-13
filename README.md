@@ -87,3 +87,11 @@ POSSEのカリキュラム課題としてコミュニティサイトを模写し
  
 - **Health first.** Staying healthy is what gives me the drive to build and the bursts of deep focus to finish. / 健康第一。健康だから意欲がわき、爆発的な集中力が出せる。
 - **Critique the idea, not the person.** I agree on this with every team before we start discussing. / 指摘はアイデアに向けて、人には向けない。議論を始める前に、チームでこのルールを共有しています。
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kamuuni/kamuuni/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kamuuni/kamuuni/output/github-snake.svg" />
+  <img alt="contribution snake" width="100%" src="https://raw.githubusercontent.com/kamuuni/kamuuni/output/github-snake.svg" />
+</picture>
